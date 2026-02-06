@@ -202,3 +202,13 @@ Une fois le serveur lancé, accédez à :
 ## 🤝 Auteur
 
 Projet développé par **Franck** - Étudiant en Master Data Engineering.# mon-réseau-social
+
+
+
+echo "# mon-réseau-social" >> README.md 
+git init 
+git add README.md 
+git commit -m "premier commit" 
+git branch -M main 
+git remote add origin https://github.com/FranckRuissel/my-social-network.git
+ git push -u origin main
